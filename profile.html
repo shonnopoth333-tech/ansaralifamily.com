@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Abu Bakar Siddique Profile - A. Ali Bari</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* Profile Page Specific CSS (Add these to style.css for cleaner code) */
+        
+        /* Main Container Adjustment for Profile Page */
+        .profile-main-container {
+            max-width: 1000px; /* প্রোফাইল এরিয়ার চওড়া নির্ধারণ */
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        /* Profile Header Area (Cover Photo and Profile Pic) */
+        .profile-header-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+            margin-bottom: 20px;
+            padding-bottom: 0; /* Padding will be managed by sub-sections */
+        }
+        
+        .cover-photo {
+            width: 100%;
+            height: 300px; /* কভার ফটোর উচ্চতা */
+            background-color: #a4b4c7; /* Placeholder color */
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+            overflow: hidden;
+            position: relative;
+        }
+        .cover-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .profile-info-bar {
+            padding: 0 20px 10px 20px;
+            display: flex;
+            align-items: flex-end; /* প্রোফাইল ছবি নিচে থাকবে */
+            border-bottom: 1px solid #e4e6eb;
+        }
+
+        .profile-pic-container {
+            margin-top: -80px; /* কভার ফটোর উপর উঠে আসবে */
+            margin-right: 20px;
+            position: relative;
+        }
+        
+        .profile-pic {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 4px solid #ffffff;
+            object-fit: cover;
+            box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile-name-details {
+            text-align: left;
+            margin-bottom: 15px;
+            padding-top: 20px;
+        }
+        .profile-name-details h2 {
+            margin: 0;
+            font-size: 32px;
+            color: #1c1e21;
+        }
+        .profile-name-details p {
+            margin: 5px 0 0 0;
+            color: #606770;
+            font-size: 16px;
+        }
+
+        /* Profile Navigation Menu */
+        .profile-nav {
+            margin-left: auto;
+            padding-bottom: 15px;
+        }
+        .profile-nav a {
+            text-decoration: none;
+            color: #606770;
+            margin-left: 20px;
+            padding: 5px 0;
+            transition: color 0.3s, border-bottom 0.3s;
+            font-weight: 500;
+        }
+        .profile-nav a:hover, .profile-nav a.active {
+            color: #1877f2;
+            border-bottom: 3px solid #1877f2;
+        }
+
+        /* Profile Content Layout (Sidebar + Main) */
+        .profile-content-layout {
+            display: flex;
+            gap: 20px;
+            padding: 0 15px 20px 15px;
+        }
+
+        .profile-sidebar {
+            flex: 0 0 40%; /* বাম কলামের প্রস্থ */
+            max-width: 40%;
+        }
+
+        .profile-feed {
+            flex-grow: 1; /* ডান কলামের প্রস্থ */
+            max-width: 60%;
+        }
+
+        /* Info Card */
+        .info-card h3 {
+            margin-top: 0;
+            border-bottom: 1px solid #e4e6eb;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+        }
+        .info-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        .info-card li {
+            padding: 5px 0;
+            font-size: 14px;
+        }
+        .info-card li strong {
+            display: inline-block;
+            width: 100px; /* লেবেল ফিক্সড প্রস্থ */
+            color: #606770;
+        }
+        
+        /* Reusing the create-post and post styles from index.html */
+
+    </style>
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="logo">
+            <h1>আ. আলী বাড়ি</h1>
+        </div>
+        
+        <nav class="main-nav">
+            <a href="home page.html">Home</a>
+            <a href="members.html">Members</a> 
+            <a href="chat.html">Chat</a> 
+            <a href="notifications.html">Notifications</a>
+            <a href="profile.html" class="active" style="margin-left: 15px;">Profile</a>
+        </nav>
+    </header>
+
+    <div class="profile-main-container">
+
+        <div class="profile-header-card">
+            
+            <div class="cover-photo">
+                <img src="family_cover.jpg" alt="Family Cover Photo"> 
+            </div>
+            
+            <div class="profile-info-bar">
+                
+                <div class="profile-pic-container">
+                    <img src="avatar.jpg" alt="Profile Picture" class="profile-pic">
+                </div>
+                
+                <div class="profile-name-details">
+                    <h2>Dr. Abu Bakar Siddique</h2>
+                    <p>Total Friends: 45 | Posts: 12</p>
+                </div>
+
+                <div class="profile-nav">
+                    <a href="#" class="active">Posts</a>
+                    <a href="#">About</a>
+                    <a href="#">Photos</a>
+                    <a href="#">Friends</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="profile-content-layout">
+            
+            <aside class="profile-sidebar">
+                <div class="card info-card">
+                    <h3>Intro</h3>
+                    <ul>
+                        <li><strong>Lives in:</strong> Dhaka, Bangladesh</li>
+                        <li><strong>Branch:</strong> 3rd Son of Ansar Ali</li>
+                        <li><strong>Occupation:</strong> Physician (MBBS)</li>
+                        <li><strong>Relationship:</strong> Married</li>
+                        <li><strong>Joined:</strong> January 2024</li>
+                    </ul>
+                </div>
+                
+                <div class="card info-card" style="margin-top: 20px;">
+                    <h3>Photos</h3>
+                    <p style="text-align: center; color: #606770;">[Photo Grid Placeholder]</p>
+                </div>
+            </aside>
+
+            <main class="profile-feed">
+                
+                <div class="card create-post">
+                    <h4>What's on your mind, Dr. Siddique?</h4>
+                    <textarea placeholder="Write a new family update..."></textarea>
+                    <button>Post</button>
+                </div>
+
+                <div class="card post">
+                    <div class="post-header">
+                        <img src="avatar.jpg" alt="Profile" class="avatar">
+                        <div>
+                            <strong>Dr. Abu Bakar Siddique</strong>
+                            <span class="timestamp">1 hour ago</span>
+                        </div>
+                    </div>
+                    <div class="post-body">
+                        <p>A great day with the family members at the Bepari House Eid Reunion! Lots of laughter and memories.</p>
+                    </div>
+                    <div class="post-actions">
+                        <a href="#">Like</a> | 
+                        <a href="#">Comment</a> | 
+                        <a href="#">Share</a>
+                    </div>
+                </div>
+
+            </main>
+        </div>
+        
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Ansar Ali Bepari House. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

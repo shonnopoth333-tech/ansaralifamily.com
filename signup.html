@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - A. Ali Bari Family Network</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* Shared Styles for Login/Signup (Add these to style.css if you want to use them across pages) */
+        body {
+            background-color: #f0f2f5; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .signup-container {
+            width: 100%;
+            max-width: 850px; /* Sign Up এর জন্য একটু বেশি চওড়া কন্টেইনার */
+            text-align: center;
+        }
+
+        .logo-large h1 {
+            color: #1877f2;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .signup-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, .1), 0 8px 16px rgba(0, 0, 0, .1);
+            padding: 25px;
+            text-align: left; /* ফর্মের টেক্সট বাম দিকে সাজানো হবে */
+        }
+        
+        .signup-card h2 {
+            margin-top: 0;
+            border-bottom: 1px solid #dddfe2;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* Form Layout: Two Columns */
+        .form-layout {
+            display: flex;
+            gap: 20px;
+        }
+
+        .column {
+            flex: 1;
+        }
+
+        /* Input Fields Styling */
+        .signup-card input[type="text"],
+        .signup-card input[type="password"],
+        .signup-card input[type="tel"],
+        .signup-card select {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #dddfe2;
+            border-radius: 6px;
+            font-size: 15px;
+            background-color: #f7f7f7;
+            box-shadow: inset 0 1px 1px rgba(0,0,0,0.075);
+        }
+        
+        /* Date & Gender Selection Group */
+        .input-group-triple {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        .input-group-triple select {
+            width: 33%;
+            margin-bottom: 0; /* No margin on grouped selects */
+        }
+        
+        /* Radio Button Styling (Gender/Status) */
+        .radio-group {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        .radio-option {
+            border: 1px solid #dddfe2;
+            border-radius: 6px;
+            padding: 8px 12px;
+            width: 50%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 15px;
+            background-color: #ffffff;
+        }
+        .radio-option input[type="radio"] {
+            margin-left: 10px;
+        }
+
+        .signup-card p.label {
+            font-size: 13px;
+            color: #606770;
+            margin-bottom: 5px;
+            margin-top: 10px;
+        }
+        
+        /* Submit Button */
+        .signup-card button.register-btn {
+            width: 50%;
+            background-color: #42b72a;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            margin: 20px auto 10px;
+            display: block; /* সেন্টার করার জন্য */
+        }
+        .signup-card button.register-btn:hover {
+            background-color: #36a420;
+        }
+        
+        .terms-text {
+            font-size: 12px; 
+            color: #606770; 
+            margin-top: 15px;
+            text-align: center;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="signup-container">
+        <div class="logo-large">
+            <h1>আ. আলী বাড়ি</h1>
+        </div>
+        
+        <div class="signup-card">
+            <h2>Create New Family Account</h2>
+            <p style="font-size: 16px; color: #606770; margin-top: -10px; margin-bottom: 20px; text-align: center;">It's quick and helps us update the family tree.</p>
+            
+            <form action="#">
+                <div class="form-layout">
+                    
+                    <div class="column">
+                        <h3>Personal Details</h3>
+                        <hr style="margin-bottom: 15px; border: 0; border-top: 1px solid #eee;">
+                        
+                        <input type="text" placeholder="First Name" required>
+                        <input type="text" placeholder="Surname" required>
+                        
+                        <input type="text" placeholder="Mobile Number" required>
+                        <input type="password" placeholder="New Password" required>
+
+                        <p class="label">Date of birth:</p>
+                        <div class="input-group-triple">
+                            <select name="day" required>
+                                <option value="">Day</option>
+                            </select>
+                            <select name="month" required>
+                                <option value="">Month</option>
+                            </select>
+                            <select name="year" required>
+                                <option value="">Year</option>
+                            </select>
+                        </div>
+                        
+                        <p class="label">Gender:</p>
+                        <div class="radio-group">
+                            <div class="radio-option">
+                                <label for="male">Male</label>
+                                <input type="radio" id="male" name="gender" value="male">
+                            </div>
+                            <div class="radio-option">
+                                <label for="female">Female</label>
+                                <input type="radio" id="female" name="gender" value="female">
+                            </div>
+                        </div>
+
+                    </div>
+                    
+                    <div class="column">
+                        <h3>Family & Address Details</h3>
+                        <hr style="margin-bottom: 15px; border: 0; border-top: 1px solid #eee;">
+                        
+                        <input type="text" placeholder="Father's Name" required>
+                        <input type="text" placeholder="Grandfather's Name (Dadar Naam)" required>
+
+                        <p class="label">Relationship with Family:</p>
+                        <div class="radio-group">
+                            <div class="radio-option" style="width: 50%;">
+                                <label for="born">Born into Family</label>
+                                <input type="radio" id="born" name="relation" value="born" checked>
+                            </div>
+                            <div class="radio-option" style="width: 50%;">
+                                <label for="inlaw">In-Law (Biye Sutre)</label>
+                                <input type="radio" id="inlaw" name="relation" value="inlaw">
+                            </div>
+                        </div>
+
+                        <p class="label">Current Location Status:</p>
+                        <div class="radio-group">
+                            <div class="radio-option" style="width: 50%;">
+                                <label for="bd">Living in Bangladesh</label>
+                                <input type="radio" id="bd" name="location" value="bd" checked>
+                            </div>
+                            <div class="radio-option" style="width: 50%;">
+                                <label for="expat">Expat/Probashi</label>
+                                <input type="radio" id="expat" name="location" value="expat">
+                            </div>
+                        </div>
+                        
+                        <input type="text" placeholder="Current City/Country (Dhaka, Dubai, etc.)" required>
+                    </div>
+
+                </div>
+                
+                <p class="terms-text">By clicking Sign Up, you agree to our Terms and Data Policy for maintaining the family tree records. </p>
+
+                <button type="submit" class="register-btn">Sign Up</button>
+            </form>
+            
+            <a href="login.html" style="font-size: 16px; margin-top: 10px; display: block; text-align: center;">Already have an account? Log In here.</a>
+        </div>
+    </div>
+
+</body>
+</html>

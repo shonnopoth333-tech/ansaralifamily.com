@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications - A. Ali Bari</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* Notifications Page Specific CSS */
+        
+        /* কন্টেইনারটিকে মাঝখানে এবং চওড়া করার জন্য */
+        .notification-page-container {
+            max-width: 700px; /* নোটিফিকেশন এরিয়ার চওড়া নির্ধারণ */
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        .notifications-list {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+            padding: 10px 0;
+        }
+        
+        .notifications-list h2 {
+            padding: 10px 20px;
+            border-bottom: 1px solid #e4e6eb;
+            margin-bottom: 10px;
+            font-size: 24px;
+            color: #1c1e21;
+        }
+
+        .notification-item {
+            display: flex;
+            align-items: center;
+            padding: 12px 20px;
+            border-bottom: 1px solid #f0f2f5;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .notification-item:hover {
+            background-color: #f0f2f5;
+        }
+
+        /* অপঠিত (Unread) নোটিফিকেশন হাইলাইট */
+        .notification-item.unread {
+            background-color: #edf2fa; /* হালকা নীল রঙ */
+        }
+        .notification-item.unread:hover {
+            background-color: #e4e6eb;
+        }
+        
+        .notif-avatar {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            margin-right: 12px;
+            object-fit: cover;
+        }
+        
+        .notif-content {
+            flex-grow: 1;
+            font-size: 15px;
+        }
+        
+        .notif-content strong {
+            font-weight: bold;
+            color: #1877f2; /* নাম নীল রঙে */
+        }
+        
+        .notif-time {
+            display: block;
+            color: #606770;
+            font-size: 12px;
+            margin-top: 2px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="logo">
+            <h1>আ. আলী বাড়ি</h1>
+        </div>
+        
+        <nav class="main-nav">
+		<a href="profile.html">Profile</a>
+            <a href="home page.html">Home</a>
+            <a href="members.html">Members</a> 
+            <a href="chat.html">Chat</a> 
+            <a href="notifications.html" class="active">Notifications</a> </nav>
+    </header>
+
+    <div class="notification-page-container">
+        
+        <div class="notifications-list">
+            
+            <h2>Notifications</h2>
+            
+            <a href="#" class="notification-item unread">
+                <img src="avatar.jpg" alt="User Avatar" class="notif-avatar">
+                <div class="notif-content">
+                    <strong>Dr. Abu Bakar Siddique</strong> liked your post: "Family meeting details are updated."
+                    <span class="notif-time">1 minute ago</span>
+                </div>
+            </a>
+            
+            <a href="#" class="notification-item unread">
+                <img src="avatar2.jpg" alt="User Avatar" class="notif-avatar">
+                <div class="notif-content">
+                    <strong>Md. Akjaman</strong> posted a new photo album: "Trip to Sundarbans."
+                    <span class="notif-time">15 minutes ago</span>
+                </div>
+            </a>
+
+            <a href="#" class="notification-item">
+                <img src="avatar2.jpg" alt="User Avatar" class="notif-avatar">
+                <div class="notif-content">
+                    <strong>MD BADUL HOSSAIN</strong> commented on your photo: "Such a lovely memory!"
+                    <span class="notif-time">2 hours ago</span>
+                </div>
+            </a>
+            
+            <a href="#" class="notification-item">
+                <img src="avatar2.jpg" alt="User Avatar" class="notif-avatar">
+                <div class="notif-content">
+                    <strong>Rafiq Ullah</strong> shared your post on his timeline.
+                    <span class="notif-time">Yesterday at 10:00 AM</span>
+                </div>
+            </a>
+            
+            <a href="#" class="notification-item">
+                <img src="avatar2.jpg" alt="Birthday Icon" class="notif-avatar">
+                <div class="notif-content">
+                    It's **Md. Akjaman's** birthday today! Send him a wish.
+                    <span class="notif-time">2 days ago</span>
+                </div>
+            </a>
+            
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Ansar Ali Bepari House. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

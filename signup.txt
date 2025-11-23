@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - A. Ali Bari Family Network</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="login.html"> 
+    <style>
+        /* Signup Specific Adjustments (optional, uses login styles) */
+        .signup-card input[name="name"],
+        .signup-card input[name="surname"] {
+            width: 48%;
+            display: inline-block;
+        }
+        .signup-card input[name="name"] {
+            margin-right: 4%;
+        }
+        
+        .signup-card select,
+        .signup-card p {
+            width: 100%;
+            padding: 10px 0;
+            margin-bottom: 10px;
+            text-align: left;
+            font-size: 14px;
+            color: #606770;
+        }
+
+        .signup-card select {
+            padding: 8px;
+            border: 1px solid #dddfe2;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        .signup-card button.register-btn {
+            width: 100%;
+            background-color: #42b72a;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .signup-card button.register-btn:hover {
+            background-color: #36a420;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="logo-large">
+            <h1>আ. আলী বাড়ি</h1>
+        </div>
+        
+        <div class="login-card signup-card">
+            <h2>Sign Up</h2>
+            <p style="font-size: 16px; color: #606770; margin-top: -10px; margin-bottom: 15px;">It's quick and easy.</p>
+            
+            <form action="#">
+                <input type="text" name="name" placeholder="First name" required>
+                <input type="text" name="surname" placeholder="Surname" required>
+                
+                <input type="text" placeholder="Mobile number or email address" required>
+                <input type="password" placeholder="New password" required>
+
+                <p>Date of birth:</p>
+                <div style="display: flex; gap: 10px;">
+                    <select name="day" style="width: 32%;" required>
+                        <option value="">Day</option>
+                        </select>
+                    <select name="month" style="width: 32%;" required>
+                        <option value="">Month</option>
+                        </select>
+                    <select name="year" style="width: 32%;" required>
+                        <option value="">Year</option>
+                        </select>
+                </div>
+                
+                <p>Gender:</p>
+                <div style="display: flex; gap: 10px;">
+                    <div style="border: 1px solid #dddfe2; border-radius: 6px; padding: 8px; width: 33%; display: flex; justify-content: space-between; align-items: center;">
+                        <label for="male">Male</label>
+                        <input type="radio" id="male" name="gender" value="male">
+                    </div>
+                    <div style="border: 1px solid #dddfe2; border-radius: 6px; padding: 8px; width: 33%; display: flex; justify-content: space-between; align-items: center;">
+                        <label for="female">Female</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                    </div>
+                    <div style="border: 1px solid #dddfe2; border-radius: 6px; padding: 8px; width: 33%; display: flex; justify-content: space-between; align-items: center;">
+                        <label for="custom">Custom</label>
+                        <input type="radio" id="custom" name="gender" value="custom">
+                    </div>
+                </div>
+
+                <p style="font-size: 12px; margin-top: 15px;">By clicking Sign Up, you agree to our Terms, Data Policy and Cookies Policy.</p>
+
+                <button type="submit" class="register-btn">Sign Up</button>
+            </form>
+            
+            <a href="login.html" style="font-size: 16px; margin-top: 20px;">Already have an account?</a>
+        </div>
+    </div>
+
+</body>
+</html>

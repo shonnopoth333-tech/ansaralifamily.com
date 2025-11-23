@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In - A. Ali Bari Family Network</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* Login/Signup Specific Styles */
+        body {
+            background-color: #f0f2f5; /* হোমপেজের মতো হালকা ব্যাকগ্রাউন্ড */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .login-container {
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        .logo-large h1 {
+            color: #1877f2; /* Facebook Blue */
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .login-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, .1), 0 8px 16px rgba(0, 0, 0, .1);
+            padding: 20px;
+        }
+
+        .login-card input[type="text"],
+        .login-card input[type="password"] {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #dddfe2;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        .login-card button.login-btn {
+            width: 100%;
+            background-color: #1877f2;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .login-card button.login-btn:hover {
+            background-color: #166fe5;
+        }
+
+        .divider {
+            border-bottom: 1px solid #dadde1;
+            margin: 20px 0;
+        }
+
+        .login-card a {
+            color: #1877f2;
+            text-decoration: none;
+            font-size: 14px;
+            display: block;
+            margin-bottom: 15px;
+        }
+        .login-card a:hover {
+            text-decoration: underline;
+        }
+
+        .login-card button.signup-btn {
+            background-color: #42b72a;
+            color: white;
+            padding: 12px 18px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            max-width: 70%;
+            margin: 0 auto;
+        }
+        .login-card button.signup-btn:hover {
+            background-color: #36a420;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-container">
+        <div class="logo-large">
+            <h1>আ. আলী বাড়ি</h1>
+        </div>
+        
+        <div class="login-card">
+            <h2>Log In</h2>
+            <form action="#">
+                <input type="text" placeholder="Email address or phone number" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="login-btn">Log In</button>
+            </form>
+            
+            <a href="#">Forgot password?</a>
+            
+            <div class="divider"></div>
+            
+            <a href="signup.html">
+                <button type="button" class="signup-btn">Create New Account</button>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

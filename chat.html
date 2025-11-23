@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Chat - A. Ali Bari</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* Chat Page Specific CSS */
+        .chat-container {
+            display: flex;
+            height: 70vh; /* চ্যাট এরিয়ার উচ্চতা নির্ধারণ */
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+            background-color: #ffffff;
+        }
+
+        /* বাম কলাম: কনভারসেশন লিস্ট */
+        .chat-sidebar {
+            flex: 0 0 320px; /* স্থির প্রস্থ */
+            border-right: 1px solid #e4e6eb;
+            overflow-y: auto;
+            background-color: #f7f7f7;
+        }
+
+        .conversation-item {
+            display: flex;
+            align-items: center;
+            padding: 10px 15px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        .conversation-item:hover, .conversation-item.active {
+            background-color: #e4e6eb;
+        }
+        .conv-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 10px;
+            object-fit: cover;
+        }
+        .conv-details strong {
+            display: block;
+            color: #1c1e21;
+        }
+        .conv-details small {
+            color: #606770;
+            font-size: 12px;
+        }
+
+        /* ডান কলাম: মেসেজ উইন্ডো */
+        .chat-window {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .message-header {
+            padding: 15px;
+            border-bottom: 1px solid #e4e6eb;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .message-area {
+            flex-grow: 1;
+            padding: 20px;
+            overflow-y: auto;
+            background-color: #ffffff;
+        }
+
+        /* মেসেজ বাবলস (Message Bubbles) */
+        .message {
+            margin-bottom: 15px;
+            display: flex;
+        }
+
+        .message.received .bubble {
+            background-color: #e4e6eb; /* Received message color */
+        }
+        .message.sent {
+            justify-content: flex-end;
+        }
+        .message.sent .bubble {
+            background-color: #1877f2; /* Sent message color (Facebook Blue) */
+            color: white;
+        }
+        
+        .bubble {
+            max-width: 60%;
+            padding: 10px 12px;
+            border-radius: 18px;
+            line-height: 1.4;
+            font-size: 14px;
+        }
+        
+        /* মেসেজ ইনপুট */
+        .message-input {
+            border-top: 1px solid #e4e6eb;
+            padding: 10px 20px;
+            display: flex;
+        }
+        .message-input input[type="text"] {
+            flex-grow: 1;
+            padding: 10px;
+            border: 1px solid #ccd0d5;
+            border-radius: 20px;
+            margin-right: 10px;
+            font-size: 14px;
+        }
+        .message-input button {
+            background-color: #1877f2;
+            color: white;
+            border: none;
+            padding: 0 15px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="logo">
+            <h1>আ. আলী বাড়ি</h1>
+        </div>
+        
+        <nav class="main-nav">
+		<a href="profile.html">Profile</a>
+            <a href="home page.html">Home</a>
+            <a href="members.html">Members</a> 
+            <a href="chat.html" class="active">Chat</a> <a href="notification.html">Notifications</a>
+        </nav>
+    </header>
+
+    <div class="container" style="max-width: 1200px; margin: 20px auto;">
+        
+        <div class="chat-container">
+            
+            <div class="chat-sidebar">
+                <div style="padding: 15px; font-size: 16px; font-weight: bold; border-bottom: 1px solid #e4e6eb;">Chats</div>
+                
+                <div class="conversation-item active">
+                    <img src="avatar.jpg" alt="User 1" class="conv-avatar">
+                    <div class="conv-details">
+                        <strong>Dr. Abu Bakar Siddique</strong>
+                        <small>You: Thanks! See you tomorrow.</small>
+                    </div>
+                </div>
+
+                <div class="conversation-item">
+                    <img src="avatar2.jpg" alt="User 2" class="conv-avatar">
+                    <div class="conv-details">
+                        <strong>Md. Akjaman</strong>
+                        <small>Photo Album link sent.</small>
+                    </div>
+                </div>
+                
+                <div class="conversation-item">
+                    <img src="avatar2.jpg" alt="User 3" class="conv-avatar">
+                    <div class="conv-details">
+                        <strong>Sumaiya Family Group</strong>
+                        <small>Rofiq: OK, I will arrange it.</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-window">
+                
+                <div class="message-header">
+                    Chat with Dr. Abu Bakar Siddique
+                </div>
+                
+                <div class="message-area">
+                    <div class="message received">
+                        <div class="bubble">Hi Riyadh! Ki Khobor tomar?</div>
+                    </div>
+                    
+                    <div class="message sent">
+                        <div class="bubble">Valo jeiyya anner ki khobor?.</div>
+                    </div>
+
+                    <div class="message received">
+                        <div class="bubble">Great! Thanks! See you tomorrow at 10 AM.</div>
+                    </div>
+                    
+                    <div class="message sent">
+                        <div class="bubble">Sounds good. Looking forward to it!</div>
+                    </div>
+                </div>
+                
+                <div class="message-input">
+                    <input type="text" placeholder="Type a message...">
+                    <button>Send</button>
+                </div>
+                
+            </div>
+            
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Ansar Ali Bepari House. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

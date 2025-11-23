@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Family Members Directory - A. Ali Bari</title>
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        /* Members Page Specific CSS - Can be moved to style.css later */
+        .member-card {
+            display: flex;
+            align-items: center;
+            padding: 15px;
+            margin-bottom: 15px;
+            border: 1px solid #e4e6eb;
+            transition: box-shadow 0.3s;
+        }
+        .member-card:hover {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .member-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-right: 20px;
+            object-fit: cover;
+            border: 3px solid #1877f2;
+        }
+        .member-details {
+            flex-grow: 1;
+        }
+        .member-details h4 {
+            margin-top: 0;
+            color: #1877f2;
+        }
+        .member-details p {
+            margin: 3px 0;
+            font-size: 13px;
+            color: #606770;
+        }
+        .member-generation {
+            font-weight: bold;
+            color: #1c1e21;
+            padding: 5px 10px;
+            background-color: #e4e6eb;
+            border-radius: 4px;
+            white-space: nowrap;
+        }
+        .generation-section {
+            padding: 10px 0;
+            margin-top: 25px;
+            border-bottom: 2px solid #ccd0d5;
+        }
+        .generation-section h2 {
+            color: #1c1e21;
+            font-size: 22px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="logo">
+            <h1>আ. আলী বাড়ি</h1>
+        </div>
+        
+        <nav class="main-nav">
+		<a href="profile.html">Profile</a>
+    <a href="home page.html">Home</a>
+    <a href="members.html">Members</a>
+    <a href="chat.html">Chat</a>
+    <a href="notification.html">Notifications</a>
+	<a href="login.html" style="margin-left: auto; text-decoration: none; color: #1c1e21; font-weight: bold; padding: 5px 10px; border: 1px solid #ccd0d5; border-radius: 4px;">Log In</a>
+</nav>
+    </header>
+
+    <div class="container">
+        
+        <aside class="left-sidebar">
+            <div class="card family-info">
+                <h3>Directory Filters</h3>
+                <p>Filter members by generation, status, or branch.</p>
+                <ul>
+                    <li><a href="#">Generation 1 (Deceased)</a></li>
+                    <li><a href="#">Generation 2 (Patriarchs)</a></li>
+                    <li><a href="#">Generation 3 (Current)</a></li>
+                    <li><a href="#">Living Members (94)</a></li>
+                    <li><a href="#">Deceased Members (50)</a></li>
+                </ul>
+            </div>
+            
+            <div class="card family-tree-card">
+                <h3>Family Tree Chart</h3>
+                <img src="Members.jpg" alt="Family Tree Chart" class="tree-image"> 
+                <p>Use the chart to navigate branches.</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            
+            <div class="generation-section">
+                <h2>Generation 3: Current Living Members</h2>
+            </div>
+
+            <div class="card member-card">
+                <img src="avatar.jpg" alt="Dr. Siddique Profile" class="member-avatar">
+                <div class="member-details">
+                    <h4>Dr. Abu Bakar Siddique</h4>
+                    <p><strong>Branch:</strong> 3rd Son of Ansar Ali</p>
+                    <p><strong>Occupation:</strong> Physician (MBBS)</p>
+                    <p><strong>Birth Date:</strong> 15 March 1975</p>
+                    <p><strong>Contact:</strong> +88017xxxxxxxx</p>
+                </div>
+                <span class="member-generation">Gen 3</span>
+            </div>
+
+            <div class="card member-card">
+                <img src="avatar2.jpg" alt="Md. Akjaman Profile" class="member-avatar">
+                <div class="member-details">
+                    <h4>Md. Akjaman</h4>
+                    <p><strong>Branch:</strong> Eldest Son of 2nd Son</p>
+                    <p><strong>Occupation:</strong> University Lecturer</p>
+                    <p><strong>Birth Date:</strong> 12 July 1988</p>
+                    <p><strong>Contact:</strong> akjaman@example.com</p>
+                </div>
+                <span class="member-generation">Gen 4</span>
+            </div>
+
+            <div class="generation-section">
+                <h2>Generation 1: The Founders</h2>
+            </div>
+            
+             <div class="card member-card" style="opacity: 0.6;">
+                <img src="avatar2.jpg" alt="Haji Ansar Ali Profile" class="member-avatar" style="border-color: #ccd0d5;">
+                <div class="member-details">
+                    <h4>Haji Ansar Ali Bepari (Deceased)</h4>
+                    <p><strong>Founder of the family.</strong></p>
+                    <p><strong>Born:</strong> Approx 1905 | <strong>Died:</strong> 1980</p>
+                    <p><strong>Contact:</strong> N/A</p>
+                </div>
+                <span class="member-generation" style="background-color: #e6e6e6;">Gen 1</span>
+            </div>
+            
+        </main>
+
+        <aside class="right-sidebar">
+            <div class="card online-members">
+                <h3>Online Now</h3>
+                <ul>
+                    <li><a href="#">Md. Shafiq</a></li>
+                    <li><a href="#">MD BADUL HOSSAIN</a></li>
+                    <li><a href="#">Ibrahim</a></li>
+                </ul>
+            </div>
+
+            <div class="card important-dates">
+                <h3>Important Dates</h3>
+                <p><strong>Today:</strong> No birthdays.</p>
+                <p><strong>Tomorrow:</strong> Md. Rafiq's birthday!</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 Ansar Ali Bepari House. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
